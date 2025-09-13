@@ -15,7 +15,7 @@
 
     & [type="checkbox"] {
         all: unset;
-        position: asbolute;
+        position: absolute;
         inset: 0;
     }
 
